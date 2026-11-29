@@ -4178,5 +4178,16 @@
     "departureAt": "2027-02-20T17:00:00+08:00",
     "returnAt": "2027-02-22T16:45:00+09:00",
     "transfers": 0
+  },
+  {
+    "scanDate": "2026-11-29",
+    "destination": "OKA",
+    "price": 8110,
+    "baseline": 10703,
+    "isDeal": false,
+    "airline": "JX",
+    "departureAt": "2027-02-20T17:00:00+08:00",
+    "returnAt": "2027-02-22T16:45:00+09:00",
+    "transfers": 0
   }
 ]
