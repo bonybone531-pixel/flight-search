@@ -4321,5 +4321,38 @@
     "departureAt": "2026-12-18T09:15:00+08:00",
     "returnAt": "2026-12-21T14:25:00+09:00",
     "transfers": 0
+  },
+  {
+    "scanDate": "2026-12-05",
+    "destination": "HKG",
+    "price": 5512,
+    "baseline": 5512,
+    "isDeal": false,
+    "airline": "UO",
+    "departureAt": "2026-12-24T20:35:00+08:00",
+    "returnAt": "2026-12-27T07:50:00+08:00",
+    "transfers": 0
+  },
+  {
+    "scanDate": "2026-12-05",
+    "destination": "OKA",
+    "price": 8039,
+    "baseline": 10703,
+    "isDeal": false,
+    "airline": "CI",
+    "departureAt": "2027-02-20T17:30:00+08:00",
+    "returnAt": "2027-02-22T13:15:00+09:00",
+    "transfers": 0
+  },
+  {
+    "scanDate": "2026-12-05",
+    "destination": "TYO",
+    "price": 24218,
+    "baseline": 26115,
+    "isDeal": false,
+    "airline": "JX",
+    "departureAt": "2026-12-18T09:15:00+08:00",
+    "returnAt": "2026-12-21T14:25:00+09:00",
+    "transfers": 0
   }
 ]
