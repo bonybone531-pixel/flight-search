@@ -4706,5 +4706,27 @@
     "departureAt": "2027-01-08T17:00:00+08:00",
     "returnAt": "2027-01-11T16:45:00+09:00",
     "transfers": 0
+  },
+  {
+    "scanDate": "2026-12-25",
+    "destination": "HKG",
+    "price": 4903,
+    "baseline": 5444,
+    "isDeal": false,
+    "airline": "UO",
+    "departureAt": "2027-02-26T13:10:00+08:00",
+    "returnAt": "2027-03-01T07:50:00+08:00",
+    "transfers": 0
+  },
+  {
+    "scanDate": "2026-12-25",
+    "destination": "OKA",
+    "price": 8034,
+    "baseline": 10542,
+    "isDeal": false,
+    "airline": "JX",
+    "departureAt": "2027-01-08T17:00:00+08:00",
+    "returnAt": "2027-01-11T20:30:00+09:00",
+    "transfers": 0
   }
 ]
